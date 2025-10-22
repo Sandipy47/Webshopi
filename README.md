@@ -1,4 +1,4 @@
-# Webshopi
+# Webshopi(Console Based)
 
 Webshopi is a simple Python command-line application that simulates an online shopping experience. It allows users to log in, browse products by category, choose products to buy, select payment methods, and receive a GST receipt for their purchases.
 
